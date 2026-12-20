@@ -66,3 +66,17 @@ A robust, secure, and modern 2-mode Universal TV Remote Android application supp
 ```
 
 Generated APKs and bundles land in `app/build/outputs/apk/debug/` and `app/build/outputs/bundle/release/`.
+
+## Development checks
+
+Use Android Studio with JDK 17 and Android SDK 35. The app requires Android 9 (API 28) or newer.
+
+On Windows, run the following from the repository root.
+
+```powershell
+.\gradlew.bat testDebugUnitTest lintDebug assembleDebug
+```
+
+On macOS or Linux, run `./gradlew testDebugUnitTest lintDebug assembleDebug`.
+
+The [Android CI workflow](.github/workflows/android.yml) runs tests, lint, and a debug build. For Bluetooth and infrared behavior, also test on a compatible physical device. Record the phone model, Android version, TV model, and selected mode when reporting a problem.
