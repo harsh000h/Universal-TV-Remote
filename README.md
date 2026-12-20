@@ -80,3 +80,8 @@ On Windows, run the following from the repository root.
 On macOS or Linux, run `./gradlew testDebugUnitTest lintDebug assembleDebug`.
 
 The [Android CI workflow](.github/workflows/android.yml) runs tests, lint, and a debug build. For Bluetooth and infrared behavior, also test on a compatible physical device. Record the phone model, Android version, TV model, and selected mode when reporting a problem.
+
+## Device compatibility
+
+See the [compatibility table and test procedure](COMPATIBILITY.md) for physical-device results.
+
